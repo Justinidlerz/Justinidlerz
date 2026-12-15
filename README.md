@@ -12,10 +12,6 @@
 </p>
 
 <p align="center">
-  <a href="https://idler.me">🌐 idler.me</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:zqc.sunny@gmail.com">✉️ say hi</a>
-  &nbsp;·&nbsp;
   📍 Shenzhen
 </p>
 

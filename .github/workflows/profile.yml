@@ -48,6 +48,6 @@ jobs:
           fi
 
           git config user.name "Justinidlerz"
-          git config user.email "zqc.sunny@gmail.com"
+          git config user.email "7475347+Justinidlerz@users.noreply.github.com"
           git commit -m "chore: refresh profile signal"
           git push
